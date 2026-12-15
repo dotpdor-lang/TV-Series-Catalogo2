@@ -1,0 +1,36 @@
+TV SERIES - INSTRUCCIONES
+
+ARCHIVOS
+- index.html: página de inicio.
+- catalogo.html: catálogo con búsqueda y filtro por género.
+- categorias.html: página para seleccionar géneros.
+- detalle.html: muestra la reseña de la serie seleccionada.
+- style.css: colores, tamaños, tarjetas y diseño adaptable.
+- script.js: información de las ocho series y funciones interactivas.
+
+PARA PROBARLO EN TU MAC
+1. Descarga y descomprime el archivo ZIP.
+2. Abre Visual Studio Code.
+3. Selecciona File > Open Folder y abre la carpeta TV-Series-Proyecto.
+4. Abre index.html.
+5. Si tienes la extensión Live Server, haz clic derecho en index.html y elige
+   Open with Live Server. Si no, puedes abrir index.html directamente en Chrome.
+
+PARA SUBIRLO A GITHUB
+1. Entra a https://github.com e inicia sesión.
+2. Crea un repositorio público llamado TV-Series.
+3. Dentro del repositorio usa Add file > Upload files.
+4. Sube TODOS los archivos de esta carpeta (no subas la carpeta ZIP).
+5. Pulsa Commit changes.
+6. En Settings > Pages, en Build and deployment elige Deploy from a branch.
+7. Selecciona la rama main y la carpeta /(root), y pulsa Save.
+8. Espera unos minutos. GitHub mostrará el enlace público de tu página.
+
+IMPORTANTE
+- index.html debe quedar en la raíz del repositorio, no dentro de otra carpeta.
+- Las imágenes se cargan desde internet; para verlas necesitas conexión.
+- Las imágenes de póster tienen una alternativa automática si alguna dirección
+  deja de funcionar.
+- Los datos y calificaciones son demostrativos, no una conexión en vivo con TVAPI.
+- Esta versión es una primera versión funcional del frontend. La conexión con la
+  API TVAPI de Django REST Framework se puede integrar después.
